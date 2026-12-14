@@ -1,4 +1,3 @@
-
 name: Build Flashlight Pro APK
 
 on:
@@ -12,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-            - name: Checkout
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           ref: main
@@ -43,3 +42,4 @@ jobs:
         with:
           name: Flashlight-Pro-APK
           path: extracted/FlashlightPro/app/build/outputs/apk/debug/*.apk
+          
